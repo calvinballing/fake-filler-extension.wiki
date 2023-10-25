@@ -12,12 +12,12 @@ To change or set a keyboard shortcut for the actions above follow the instructio
 
 Type chrome://extensions/shortcuts in the address bar of the browser to open up the shortcuts page for extensions. Find Fake Filler and make the changes as necessary.
 
-## [Edge (Chromium)]
+## Edge (Chromium)
 
 May come later.  For now you can use the original Fake Filler.
 Type edge://extensions/shortcuts in the address bar of the browser to open up the shortcuts page for extensions. Find Fake Filler and make the changes as necessary.
 
-## [Firefox]
+## Firefox
 
 May come later.  For now you can use the original Fake Filler.
 Follow the instructions here: [Manage extension shortcuts in Firefox](https://support.mozilla.org/en-US/kb/manage-extension-shortcuts-firefox)

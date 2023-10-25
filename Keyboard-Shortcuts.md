@@ -10,13 +10,13 @@ To change or set a keyboard shortcut for the actions above follow the instructio
 
 ## Chrome
 
-Type chrome://extensions/shortcuts in the address bar of the browser to open up the shortcuts page for extensions. Find Fake Filler and make the changes as necessary.
+Type `chrome://extensions/shortcuts` in the address bar of the browser to open up the shortcuts page for extensions. Find Fake Filler and make the changes as necessary.
 
 ## Edge (Chromium)
 
 _May come later.  For now you can use the original Fake Filler._
 
-Type edge://extensions/shortcuts in the address bar of the browser to open up the shortcuts page for extensions. Find Fake Filler and make the changes as necessary.
+Type `edge://extensions/shortcuts` in the address bar of the browser to open up the shortcuts page for extensions. Find Fake Filler and make the changes as necessary.
 
 ## Firefox
 

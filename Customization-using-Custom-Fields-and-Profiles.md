@@ -8,10 +8,10 @@ Custom fields determine how Fake Filler 2 will generate dummy data for the input
 
 Fake Filler 2 can use the ID, NAME, CLASS, and PLACEHOLDER values of an input field in addition to the label text to determine its data type. You can determine what the extension will use to match input fields by changing the settings in the General section of the options page. You can adjust the search phrases in the Match field to tweak how Fake Filler 2 determines the correct data type.
 
-Basically, any partial match in the attributes underlined:
+Basically, any partial match in the places with the word "match" below:
 
 ```
-<label for="match">match</label>
+<label for="match"><match</label>
 <input type="anything" id="match" name="match" class="match" />
 ```
 

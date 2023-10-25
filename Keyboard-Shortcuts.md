@@ -14,10 +14,12 @@ Type chrome://extensions/shortcuts in the address bar of the browser to open up 
 
 ## Edge (Chromium)
 
-May come later.  For now you can use the original Fake Filler.
+_May come later.  For now you can use the original Fake Filler._
+
 Type edge://extensions/shortcuts in the address bar of the browser to open up the shortcuts page for extensions. Find Fake Filler and make the changes as necessary.
 
 ## Firefox
 
-May come later.  For now you can use the original Fake Filler.
+_May come later.  For now you can use the original Fake Filler._
+
 Follow the instructions here: [Manage extension shortcuts in Firefox](https://support.mozilla.org/en-US/kb/manage-extension-shortcuts-firefox)

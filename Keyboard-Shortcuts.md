@@ -1,8 +1,8 @@
 Fake Filler provides three actions that can be triggers via a keyboard shortcut:
 
-1. Fill all inputs: This fills all input fields in the page with dummy data. This action is the same as clicking on the Fake Filler icon on your browser toolbar.
-1. Fill this form: This fills the current form with dummy data. A field within the form must have focus.
-1. Fill this input field: This fills the current field having focus with dummy data.
+1. **Fill all inputs**: This fills all input fields in the page with dummy data. This action is the same as clicking on the Fake Filler icon on your browser toolbar.
+1. **Fill this form**: This fills the current form with dummy data. A field within the form must have focus.
+1. **Fill this input field**: This fills the current field having focus with dummy data.
 
 # Set/Change Keyboard Shortcuts
 

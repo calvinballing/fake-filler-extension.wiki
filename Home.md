@@ -1,2 +1,2 @@
-[Customization using Custom Fields and Profiles](https://github.com/calvinballing/fake-filler-extension/wiki/Customization-using-Custom-Fields-and-Profiles): Learn how to customize Fake Filler.
-[Keyboard Shortcuts](https://github.com/calvinballing/fake-filler-extension/wiki/Keyboard-Shortcuts): Explains how to set and use the extension using keyboard shortcuts.
+* [Customization using Custom Fields and Profiles](https://github.com/calvinballing/fake-filler-extension/wiki/Customization-using-Custom-Fields-and-Profiles): Learn how to customize Fake Filler.
+* [Keyboard Shortcuts](https://github.com/calvinballing/fake-filler-extension/wiki/Keyboard-Shortcuts): Explains how to set and use the extension using keyboard shortcuts.

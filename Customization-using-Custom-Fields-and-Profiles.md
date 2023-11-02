@@ -6,7 +6,7 @@ Custom fields determine how Fake Filler 2 will generate dummy data for the input
 
 ## How Fake Filler 2 matches custom fields
 
-Fake Filler 2 can use the ID, NAME, CLASS, and PLACEHOLDER values of an input field in addition to the label text to determine its data type. You can determine what the extension will use to match input fields by changing the settings in the General section of the options page. You can adjust the search phrases in the Match field to tweak how Fake Filler 2 determines the correct data type.
+Fake Filler 2 can use the ID, NAME, CLASS, and PLACEHOLDER values of an input field in addition to the label text to determine its data type. Additionally, you can customize the list of attributes by adding your own to the `Custom Attributes` field such as `data` or `testid`. You can determine what the extension will use to match input fields by changing the settings in the General section of the options page. You can adjust the search phrases in the Text Match and Regex Match fields to tweak how Fake Filler 2 determines the correct data type.
 
 Basically, any partial match in the places with the word "match" below:
 
@@ -39,8 +39,6 @@ For example, consider a field `<input type="tel" name="credit_card_number" />` o
 
 Profiles allow you to create different custom fields for different sites. Fake Filler 2 comes with a `Default` profile, which contains some default custom fields. This Default profile cannot be deleted and custom fields within this profile will be used if matching custom fields are not found in other profiles.
 
-Profiles can be created from the Custom Fields page. A profile must have a regular expression that matches the URL of the page that the profile will apply to. When Fake Filler 2 finds a profile that matches the URL of the page on the current tab, the extension icon will have a badge and the tooltip will show the name of the matching profile.
-
-[TODO]
+Profiles can be created from the Custom Fields page. A profile must have a regular expression that matches the URL of the page that the profile will apply to. When Fake Filler 2 finds a profile that matches the URL of the page on the current tab, the extension icon will have a gold star badge and the tooltip will show the name of the matching profile.
 
 If more than one profile matches the URL of the current tab, then the first one will be used.
